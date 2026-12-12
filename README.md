@@ -1,4 +1,4 @@
-[![Egemen Ulutaş · Web, Mobile, Simulation, Graphics](images/profile.svg)](https://egemen-portfoy.vercel.app/)
+<a href="https://egemen-portfoy.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/terminal-dark.svg"/><img width="100%" src="images/terminal-light.svg" alt="Egemen Ulutaş · Software Developer"/></picture></a>
 
 <p align="center"><a href="https://egemen-portfoy.vercel.app/"><b>Canlı demolar ↗</b></a>　 ·　 <a href="https://github.com/egemenulutas123-wq?tab=repositories">Tüm depolar</a>　 ·　 <a href="https://github.com/egemenulutas123-wq/egemenulutas123-wq/issues/new">İletişim</a>　 ·　 <a href="https://github.com/egemenulutas123-wq/egemenulutas123-wq/blob/main/README.en.md">English</a></p>
 
@@ -56,6 +56,12 @@ Bir araziyi yeniden oluşturmak için her tepeyi ve binayı ayrı ayrı saklamak
 
 **Algoritma çalışmaları**　 [City Generator](https://github.com/egemenulutas123-wq/procedural-city-generator) · [Dungeon Engine](https://github.com/egemenulutas123-wq/procedural-dungeon-engine)
 
+## İki projede veri akışı
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/flow-tr-dark.svg"/><img width="100%" src="images/flow-tr-light.svg" alt="TerraForge ayarlardan sahneye, LumaSprite katmanlardan ışık önizlemesine"/></picture>
+
+[TerraForge · world.ts](https://github.com/egemenulutas123-wq/TerraForge-3D/blob/main/src/world.ts)　 ·　 [LumaSprite · normal.ts](https://github.com/egemenulutas123-wq/lumasprite-studio/blob/main/src/normal.ts)
+
 ## Kullandığım teknolojiler
 
 | Alan | Araçlar |
@@ -68,10 +74,21 @@ Bir araziyi yeniden oluşturmak için her tepeyi ve binayı ayrı ayrı saklamak
 
 ## GitHub etkinliğim
 
-[![Açık depoların birincil programlama dilleri](images/activity.svg)](https://github.com/egemenulutas123-wq?tab=repositories)
-[![GitHub katkı takvimi](images/calendar.svg)](https://github.com/egemenulutas123-wq#year-list-container)
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stats-tr-dark.svg"/><img width="100%" src="images/stats-tr-light.svg" alt="Açık depolar, yıldızlar, commit, pull request ve en uzun katkı serisi"/></picture>
 
-<sub>Üstte her açık depo tek bir ana dille sayılır. Altta GitHub profilindeki son bir yıllık katkı yoğunluğu gösterilir. Grafikler pazartesi günleri güncellenir.</sub>
+<a href="https://github.com/egemenulutas123-wq#year-list-container"><picture><source media="(prefers-color-scheme: dark)" srcset="images/city-dark.svg"/><img width="100%" src="images/city-light.svg" alt="Son 365 günlük katkı şehri"/></picture></a>
+
+Her bina bir günü temsil eder. Katkı sayısı arttıkça bina yükselir. Açık depo ve yıldız sayıları güncel toplamları, diğer kartlar son bir yıllık GitHub etkinliğini gösterir.
+
+<details>
+<summary>Dil dağılımı ve katkı takvimi</summary>
+
+![Depo başına bir ana dil](images/activity.svg)
+![Katkı takvimi](images/calendar.svg)
+
+</details>
+
+<sub>Her pazartesi güncellenir.</sub>
 
 ## İletişim
 

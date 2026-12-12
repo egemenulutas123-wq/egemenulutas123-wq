@@ -1,4 +1,4 @@
-[![Egemen Ulutaş · Web, Mobile, Simulation, Graphics](images/profile.svg)](https://egemen-portfoy.vercel.app/en/)
+<a href="https://egemen-portfoy.vercel.app/en/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/terminal-dark.svg"/><img width="100%" src="images/terminal-light.svg" alt="Egemen Ulutaş · Software Developer"/></picture></a>
 
 <p align="center"><a href="https://egemen-portfoy.vercel.app/en/"><b>Live demos ↗</b></a>　 ·　 <a href="https://github.com/egemenulutas123-wq?tab=repositories">Repositories</a>　 ·　 <a href="https://github.com/egemenulutas123-wq/egemenulutas123-wq/issues/new">Contact</a>　 ·　 <a href="https://github.com/egemenulutas123-wq">Türkçe</a></p>
 
@@ -56,6 +56,12 @@ How much of a landscape do you need to save to recreate it? TerraForge regenerat
 
 **Algorithm studies**　 [City Generator](https://github.com/egemenulutas123-wq/procedural-city-generator) · [Dungeon Engine](https://github.com/egemenulutas123-wq/procedural-dungeon-engine)
 
+## Data flow in two projects
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/flow-en-dark.svg"/><img width="100%" src="images/flow-en-light.svg" alt="TerraForge from controls to scene, LumaSprite from layers to lighting preview"/></picture>
+
+[TerraForge · world.ts](https://github.com/egemenulutas123-wq/TerraForge-3D/blob/main/src/world.ts)　 ·　 [LumaSprite · normal.ts](https://github.com/egemenulutas123-wq/lumasprite-studio/blob/main/src/normal.ts)
+
 ## Tools I use
 
 | Area | Tools |
@@ -68,10 +74,21 @@ How much of a landscape do you need to save to recreate it? TerraForge regenerat
 
 ## GitHub activity
 
-[![Public repositories by primary language](images/activity.svg)](https://github.com/egemenulutas123-wq?tab=repositories)
-[![GitHub contribution calendar](images/calendar.svg)](https://github.com/egemenulutas123-wq#year-list-container)
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stats-en-dark.svg"/><img width="100%" src="images/stats-en-light.svg" alt="Public repositories, stars, commits, pull requests and best streak"/></picture>
 
-<sub>Each public repository counts once by primary language. The calendar shows the past year of activity on my public GitHub profile. Both charts refresh on Mondays.</sub>
+<a href="https://github.com/egemenulutas123-wq#year-list-container"><picture><source media="(prefers-color-scheme: dark)" srcset="images/city-dark.svg"/><img width="100%" src="images/city-light.svg" alt="365-day contribution city"/></picture></a>
+
+Each building represents one day. More contributions make a taller building. Public repositories and stars are totals at refresh time. The other cards cover the past year of GitHub activity.
+
+<details>
+<summary>Language breakdown and contribution calendar</summary>
+
+![One primary language per repository](images/activity.svg)
+![Contribution calendar](images/calendar.svg)
+
+</details>
+
+<sub>Updated on Mondays.</sub>
 
 ## Contact
 
