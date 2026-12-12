@@ -1,3 +1,5 @@
+**Türkçe** / [English](https://github.com/egemenulutas123-wq/egemenulutas123-wq/blob/main/README.en.md)
+
 # Merhaba, ben Egemen Ulutaş
 
 Tarayıcıda deneyebileceğin simülasyonlar ve yaratıcı araçlar geliştiriyorum. Projelerimde parçacık fiziği, piksel çizimi ve gerçek zamanlı telemetriyle çalışıyorum.
