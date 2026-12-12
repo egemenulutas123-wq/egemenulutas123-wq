@@ -1,39 +1,59 @@
-[Türkçe](https://github.com/egemenulutas123-wq) / **English**
+[Türkçe](https://github.com/egemenulutas123-wq) · **English**　 /　 **[Portfolio ↗](https://egemen-portfoy.vercel.app/en/)**
 
-# Hi, I’m Egemen Ulutaş
+![Egemen Ulutaş — Software Developer](images/profile.svg)
 
-I build simulations and creative tools you can try in your browser. My projects explore particle physics, pixel art, and real-time telemetry.
+I build web and mobile apps and study Visual Communication Design at Aydın Adnan Menderes University. My work brings design and programming together through real-time dashboards and pixel art tools.
 
-[![Live portfolio · Vercel](https://img.shields.io/badge/Live%20portfolio-Vercel-171717?style=for-the-badge&logo=vercel&logoColor=white)](https://egemen-portfoy.vercel.app)
+I built **Bil Düello**, a multiplayer trivia game in React Native, and published it on Google Play.
 
-## Featured projects
+## Selected projects
 
-### Elemental Sandbox
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/egemenulutas123-wq/butik-klinik-saas"><img width="100%" alt="Klinik.SaaS" src="https://raw.githubusercontent.com/egemenulutas123-wq/butik-klinik-saas/main/docs/ekran/panel.jpg"/></a>
+<h3><a href="https://github.com/egemenulutas123-wq/butik-klinik-saas">Klinik.SaaS</a></h3>
+<p>I brought scheduling, patient records and inventory into one dashboard.</p>
+<sub>Python · Flask</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/egemenulutas123-wq/swarmgcs"><img width="100%" alt="SwarmGCS" src="images/swarm.jpg"/></a>
+<h3><a href="https://github.com/egemenulutas123-wq/swarmgcs">SwarmGCS</a></h3>
+<p>I plot positions and live telemetry for 12 simulated drones on a map.</p>
+<sub>FastAPI · WebSocket · React</sub> · <a href="https://swarmgcs.onrender.com">Demo ↗</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/egemenulutas123-wq/TerraForge-3D"><img width="100%" alt="TerraForge 3D" src="https://raw.githubusercontent.com/egemenulutas123-wq/TerraForge-3D/main/docs/screenshots/sunset.png"/></a>
+<h3><a href="https://github.com/egemenulutas123-wq/TerraForge-3D">TerraForge 3D</a></h3>
+<p>I generate reproducible 3D landscapes and cities from a seed.</p>
+<sub>TypeScript · Three.js</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/egemenulutas123-wq/lumasprite-studio"><img width="100%" alt="LumaSprite Studio" src="images/lumasprite.jpg"/></a>
+<h3><a href="https://github.com/egemenulutas123-wq/lumasprite-studio">LumaSprite Studio</a></h3>
+<p>I turn pixel art into normal maps and preview the lighting in real time.</p>
+<sub>WebGL 2 · GLSL</sub> · <a href="https://lumasprite-studio.vercel.app">Demo ↗</a>
+</td>
+</tr>
+</table>
 
-A pixel physics sandbox with 14 elements. Watch lava react with water, trigger blast waves, and see how heat spreads.
+**Try it in your browser** · [Elemental Sandbox](https://github.com/egemenulutas123-wq/elemental-sandbox) — Explore heat transfer and watch lava react with water across a sandbox of 14 elements. [Demo ↗](https://elemental-sandbox-three.vercel.app)
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-5733A8?style=flat-square&logo=vite&logoColor=white) ![Canvas 2D](https://img.shields.io/badge/Canvas%202D-31465A?style=flat-square) ![TypedArray](https://img.shields.io/badge/TypedArray-4D5663?style=flat-square)
+## Tools I use
 
-![Volcano scene showing flowing lava and the element palette](images/elemental.jpg)
+![TypeScript, Python, C#, React, FastAPI, Firebase, Three.js, Unity, Git, Docker](https://skillicons.dev/icons?i=ts,py,cs,react,fastapi,firebase,threejs,unity,git,docker&perline=10)
 
-[GitHub repository](https://github.com/egemenulutas123-wq/elemental-sandbox) · [Live demo ↗](https://elemental-sandbox-three.vercel.app)
+| Area | Technologies |
+| --- | --- |
+| Web & API | TypeScript, React, Python, Flask, FastAPI, WebSocket |
+| Mobile | React Native, Expo, Firebase |
+| Graphics and games | Three.js, WebGL 2, GLSL, Unity, C# |
 
-### LumaSprite Studio
+**Primary language across public repositories** · TypeScript 5 · HTML 5 · Python 4 · Unclassified 1  
+<sub>GitHub data, 12 December 2026</sub>
 
-A layered pixel art editor with frame animation and real-time lighting. Generate normal maps from your sprites and export them as an atlas.
+**More work** · [Soru Bankam API](https://github.com/egemenulutas123-wq/sorubankam-backend) · [City Generator](https://github.com/egemenulutas123-wq/procedural-city-generator) · [Dungeon Engine](https://github.com/egemenulutas123-wq/procedural-dungeon-engine)
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-5733A8?style=flat-square&logo=vite&logoColor=white) ![Canvas 2D](https://img.shields.io/badge/Canvas%202D-31465A?style=flat-square) ![WebGL2](https://img.shields.io/badge/WebGL2-8F2635?style=flat-square&logo=webgl&logoColor=white) ![GLSL](https://img.shields.io/badge/GLSL-536643?style=flat-square)
-
-![Crystal sprite in the pixel editor with the WebGL2 lighting preview](images/lumasprite.jpg)
-
-[GitHub repository](https://github.com/egemenulutas123-wq/lumasprite-studio) · [Live demo ↗](https://lumasprite-studio.vercel.app)
-
-### SwarmGCS
-
-A real-time simulator for a 12-drone swarm. Set waypoints, no-fly zones, and formations while monitoring live telemetry.
-
-![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-00746B?style=flat-square&logo=fastapi&logoColor=white) ![WebSocket](https://img.shields.io/badge/WebSocket-465467?style=flat-square) ![React](https://img.shields.io/badge/React-235B75?style=flat-square&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Canvas 2D](https://img.shields.io/badge/Canvas%202D-31465A?style=flat-square)
-
-![Drone swarm on the flight map alongside the live telemetry panel](images/swarm.jpg)
-
-[GitHub repository](https://github.com/egemenulutas123-wq/swarmgcs) · [Live demo ↗](https://swarmgcs.onrender.com)
+[Public repositories ↗](https://github.com/egemenulutas123-wq?tab=repositories) · [Contribution history](https://github.com/egemenulutas123-wq#year-list-container)

@@ -1,39 +1,59 @@
-**Türkçe** / [English](https://github.com/egemenulutas123-wq/egemenulutas123-wq/blob/main/README.en.md)
+**Türkçe** · [English](https://github.com/egemenulutas123-wq/egemenulutas123-wq/blob/main/README.en.md)　 /　 **[Portföy ↗](https://egemen-portfoy.vercel.app/)**
 
-# Merhaba, ben Egemen Ulutaş
+![Egemen Ulutaş — Software Developer](images/profile.svg)
 
-Tarayıcıda deneyebileceğin simülasyonlar ve yaratıcı araçlar geliştiriyorum. Projelerimde parçacık fiziği, piksel çizimi ve gerçek zamanlı telemetriyle çalışıyorum.
+Web ve mobil uygulamalar geliştiriyorum. Aydın Adnan Menderes Üniversitesi’nde Görsel İletişim Tasarımı okuyorum. Tasarım ve yazılımı gerçek zamanlı veri panelleri ve piksel çizim araçları geliştirirken bir araya getiriyorum.
 
-[![Canlı portföy · Vercel](https://img.shields.io/badge/Canl%C4%B1%20portf%C3%B6y-Vercel-171717?style=for-the-badge&logo=vercel&logoColor=white)](https://egemen-portfoy.vercel.app)
+React Native ile geliştirdiğim mobil bilgi yarışması **Bil Düello**’yu Google Play’de yayımladım.
 
-## Öne çıkan projeler
+## Seçili projeler
 
-### Elemental Sandbox
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/egemenulutas123-wq/butik-klinik-saas"><img width="100%" alt="Klinik.SaaS" src="https://raw.githubusercontent.com/egemenulutas123-wq/butik-klinik-saas/main/docs/ekran/panel.jpg"/></a>
+<h3><a href="https://github.com/egemenulutas123-wq/butik-klinik-saas">Klinik.SaaS</a></h3>
+<p>Randevuları, hasta dosyalarını ve stok takibini tek panelde topladım.</p>
+<sub>Python · Flask</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/egemenulutas123-wq/swarmgcs"><img width="100%" alt="SwarmGCS" src="images/swarm.jpg"/></a>
+<h3><a href="https://github.com/egemenulutas123-wq/swarmgcs">SwarmGCS</a></h3>
+<p>12 sanal aracın konumunu ve telemetrisini canlı haritada gösteriyorum.</p>
+<sub>FastAPI · WebSocket · React</sub> · <a href="https://swarmgcs.onrender.com">Demo ↗</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/egemenulutas123-wq/TerraForge-3D"><img width="100%" alt="TerraForge 3D" src="https://raw.githubusercontent.com/egemenulutas123-wq/TerraForge-3D/main/docs/screenshots/sunset.png"/></a>
+<h3><a href="https://github.com/egemenulutas123-wq/TerraForge-3D">TerraForge 3D</a></h3>
+<p>Aynı başlangıç değeriyle tekrar üretilebilen 3B araziler ve şehirler tasarlıyorum.</p>
+<sub>TypeScript · Three.js</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/egemenulutas123-wq/lumasprite-studio"><img width="100%" alt="LumaSprite Studio" src="images/lumasprite.jpg"/></a>
+<h3><a href="https://github.com/egemenulutas123-wq/lumasprite-studio">LumaSprite Studio</a></h3>
+<p>Piksel çizimlerinden normal haritaları üretiyor ve ışığın etkisini anında gösteriyorum.</p>
+<sub>WebGL 2 · GLSL</sub> · <a href="https://lumasprite-studio.vercel.app">Demo ↗</a>
+</td>
+</tr>
+</table>
 
-14 elementli piksel fiziği simülatörü. Lav ve su tepkimelerini, patlama dalgalarını ve ısı yayılımını deneyebilirsin.
+**Tarayıcıda dene** · [Elemental Sandbox](https://github.com/egemenulutas123-wq/elemental-sandbox) — 14 elementle ısı yayılımını ve lavın suyla etkileşimini gözlemle. [Demo ↗](https://elemental-sandbox-three.vercel.app)
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-5733A8?style=flat-square&logo=vite&logoColor=white) ![Canvas 2D](https://img.shields.io/badge/Canvas%202D-31465A?style=flat-square) ![TypedArray](https://img.shields.io/badge/TypedArray-4D5663?style=flat-square)
+## Kullandığım teknolojiler
 
-![Yanardağ sahnesi, lav akışı ve element paleti](images/elemental.jpg)
+![TypeScript, Python, C#, React, FastAPI, Firebase, Three.js, Unity, Git, Docker](https://skillicons.dev/icons?i=ts,py,cs,react,fastapi,firebase,threejs,unity,git,docker&perline=10)
 
-[GitHub deposu](https://github.com/egemenulutas123-wq/elemental-sandbox) · [Canlı demo ↗](https://elemental-sandbox-three.vercel.app)
+| Alan | Teknolojiler |
+| --- | --- |
+| Web & API | TypeScript, React, Python, Flask, FastAPI, WebSocket |
+| Mobil | React Native, Expo, Firebase |
+| Grafik ve oyun | Three.js, WebGL 2, GLSL, Unity, C# |
 
-### LumaSprite Studio
+**Açık depoların ana dili** · TypeScript 5 · HTML 5 · Python 4 · Dil atanmamış 1  
+<sub>GitHub verileri, 12 Aralık 2026</sub>
 
-Katmanlı piksel çizimi, kare animasyonu ve canlı aydınlatma. Çizdiğin sprite’tan normal harita üretip atlas olarak dışa aktarabilirsin.
+**Diğer çalışmalar** · [Soru Bankam API](https://github.com/egemenulutas123-wq/sorubankam-backend) · [City Generator](https://github.com/egemenulutas123-wq/procedural-city-generator) · [Dungeon Engine](https://github.com/egemenulutas123-wq/procedural-dungeon-engine)
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-5733A8?style=flat-square&logo=vite&logoColor=white) ![Canvas 2D](https://img.shields.io/badge/Canvas%202D-31465A?style=flat-square) ![WebGL2](https://img.shields.io/badge/WebGL2-8F2635?style=flat-square&logo=webgl&logoColor=white) ![GLSL](https://img.shields.io/badge/GLSL-536643?style=flat-square)
-
-![Kristal sprite çizimi ve WebGL2 ışık önizlemesi](images/lumasprite.jpg)
-
-[GitHub deposu](https://github.com/egemenulutas123-wq/lumasprite-studio) · [Canlı demo ↗](https://lumasprite-studio.vercel.app)
-
-### SwarmGCS
-
-12 drone’lu gerçek zamanlı sürü simülatörü. Uçuş hedeflerini, yasak bölgeleri ve formasyonları ayarlayıp canlı telemetriyi izleyebilirsin.
-
-![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-00746B?style=flat-square&logo=fastapi&logoColor=white) ![WebSocket](https://img.shields.io/badge/WebSocket-465467?style=flat-square) ![React](https://img.shields.io/badge/React-235B75?style=flat-square&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Canvas 2D](https://img.shields.io/badge/Canvas%202D-31465A?style=flat-square)
-
-![Drone sürüsü, uçuş haritası ve canlı telemetri paneli](images/swarm.jpg)
-
-[GitHub deposu](https://github.com/egemenulutas123-wq/swarmgcs) · [Canlı demo ↗](https://swarmgcs.onrender.com)
+[Tüm açık depolar ↗](https://github.com/egemenulutas123-wq?tab=repositories) · [Katkı grafiği](https://github.com/egemenulutas123-wq#year-list-container)
