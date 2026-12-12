@@ -1,15 +1,23 @@
-[![Egemen Ulutaş — Software Developer](images/profile.svg)](https://egemen-portfoy.vercel.app/en/)
+[![Egemen Ulutaş · Web, Mobile, Simulation, Graphics](images/profile.svg)](https://egemen-portfoy.vercel.app/en/)
 
 <p align="center"><a href="https://egemen-portfoy.vercel.app/en/"><b>Live demos ↗</b></a>　 ·　 <a href="https://github.com/egemenulutas123-wq?tab=repositories">Repositories</a>　 ·　 <a href="https://github.com/egemenulutas123-wq/egemenulutas123-wq/issues/new">Contact</a>　 ·　 <a href="https://github.com/egemenulutas123-wq">Türkçe</a></p>
 
-## Hi, I’m Egemen
+I’m Egemen. I build **web and mobile apps** and study Visual Communication Design at Aydın Adnan Menderes University. I bring code and visual design together through maps, simulations and drawing tools.
 
-I build web and mobile apps and study Visual Communication Design at Aydın Adnan Menderes University. I draw on my design training most when working with live data. In SwarmGCS, for example, you can track 12 vehicles on a single map.
+## Mobile products and APIs
 
-> **Currently building**  
-> I’m working on terrain and city generation in TerraForge 3D. I’m also building a narrative game in Unity where tuning a radio is part of solving puzzles.
+**Bil Düello**　 `Published on Google Play`　 `React Native` `Firebase`  
+I published this real-time trivia game on Google Play. Players join with a nickname without creating an account. Firestore tracks scores and trophies.
 
-## Selected work
+**[Soru Bankam API](https://github.com/egemenulutas123-wq/sorubankam-backend)**　 `TypeScript` `Express` `PostgreSQL`  
+After prototyping with Supabase, I rebuilt the backend with separate API routes for question sets, quiz attempts and badges.
+
+## Project showcase
+
+[![TerraForge 3D — Day, sunset, night and terrain views](images/showcase.gif)](https://github.com/egemenulutas123-wq/TerraForge-3D)
+
+**[TerraForge 3D](https://github.com/egemenulutas123-wq/TerraForge-3D)**　 `React` `TypeScript` `Three.js`  
+How much of a landscape do you need to save to recreate it? TerraForge regenerates the same world from the same seed and settings. The gallery cycles through four screenshots from the app.
 
 <table>
 <tr>
@@ -30,11 +38,11 @@ I build web and mobile apps and study Visual Communication Design at Aydın Adna
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/egemenulutas123-wq/TerraForge-3D"><img width="100%" alt="TerraForge 3D" src="https://raw.githubusercontent.com/egemenulutas123-wq/TerraForge-3D/main/docs/screenshots/sunset.png"/></a>
-<p><sub><b>03　3D GRAPHICS</b></sub></p>
-<h3><a href="https://github.com/egemenulutas123-wq/TerraForge-3D">TerraForge 3D</a></h3>
-<p>I tied terrain and city generation to a single seed so the same landscape can be recreated.</p>
-<sub>TypeScript · Three.js</sub>
+<a href="https://github.com/egemenulutas123-wq/elemental-sandbox"><img src="images/elemental.jpg" width="100%" alt="Elemental Sandbox"/></a>
+<p><sub><b>03　PHYSICS</b></sub></p>
+<h3><a href="https://github.com/egemenulutas123-wq/elemental-sandbox">Elemental Sandbox</a></h3>
+<p>Draw water in the path of lava in this 14-element simulation. Switch to thermal view to compare how quickly heat travels through different materials.</p>
+<sub>Canvas 2D · TypeScript</sub> · <a href="https://elemental-sandbox-three.vercel.app">Demo ↗</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/egemenulutas123-wq/lumasprite-studio"><img width="100%" alt="LumaSprite Studio" src="images/lumasprite.jpg"/></a>
@@ -46,30 +54,21 @@ I build web and mobile apps and study Visual Communication Design at Aydın Adna
 </tr>
 </table>
 
-## Mobile apps and APIs
+**Algorithm studies**　 [City Generator](https://github.com/egemenulutas123-wq/procedural-city-generator) · [Dungeon Engine](https://github.com/egemenulutas123-wq/procedural-dungeon-engine)
 
-**Bil Düello**　 `React Native` `Firebase`  
-I published this real-time trivia game on Google Play. Players join with a nickname without creating an account. Firestore tracks scores and trophies.
+## What I’m exploring
 
-**[Soru Bankam API](https://github.com/egemenulutas123-wq/sorubankam-backend)**　 `TypeScript` `Express` `PostgreSQL`  
-After prototyping with Supabase, I rebuilt the backend with separate API routes for question sets, quiz attempts and badges.
+- **Unity · C#** — I’m turning radio tuning into a puzzle mechanic for a narrative game.
+- **Arduino · ESP32** — I’m exploring sensor data collection for a smart emergency cabinet.
+- **Python · OpenCV** — I’m studying computer vision for autonomous systems.
 
-## Try it in your browser
+## Milestones
 
-<table><tr>
-<td width="48%"><a href="https://elemental-sandbox-three.vercel.app"><img src="images/elemental.jpg" width="100%" alt="Elemental Sandbox"/></a></td>
-<td><h3>Elemental Sandbox</h3>
-Open the volcano scene, draw water in the lava’s path and switch to the thermal view to see heat spread. The simulation has 14 elements.
-<p><a href="https://elemental-sandbox-three.vercel.app"><b>Launch demo ↗</b></a> · <a href="https://github.com/egemenulutas123-wq/elemental-sandbox">Source</a></p></td>
-</tr></table>
-
-## Education and teams
-
-| Program or team | My involvement |
+| Date | Milestone |
 | --- | --- |
-| Aydın Adnan Menderes University | Undergraduate student in Visual Communication Design. |
-| Siber Vatan 2026 | Accepted into the program through Fırat Development Agency. |
-| Tulgar | Joined the team in December 2026. My interests include autonomous systems and simulation. |
+| Dec 2026 | Joined the Tulgar team. |
+| Aug 2026 | Released Bil Düello on Google Play. |
+| Dec 2025 | Accepted into Siber Vatan 2026 through Fırat Development Agency. |
 
 ## Tools I use
 
@@ -83,12 +82,13 @@ Open the volcano scene, draw water in the lava’s path and switch to the therma
 
 ## GitHub activity
 
-[![TypeScript 5, HTML 5, Python 4, unclassified 1](images/languages-en.svg)](https://github.com/egemenulutas123-wq?tab=repositories)
+[![Public repositories by primary language](images/activity.svg)](https://github.com/egemenulutas123-wq?tab=repositories)
+[![GitHub contribution calendar](images/calendar.svg)](https://github.com/egemenulutas123-wq#year-list-container)
 
-[Contribution graph](https://github.com/egemenulutas123-wq#year-list-container) · [City generator](https://github.com/egemenulutas123-wq/procedural-city-generator) · [Dungeon engine](https://github.com/egemenulutas123-wq/procedural-dungeon-engine)
+<sub>Each public repository counts once by primary language. The calendar shows the past year of activity on my public GitHub profile. Both charts refresh on Mondays.</sub>
 
 ## Contact
 
-Tried one of my projects? I’d love to hear which feature you used and what I could improve.
+For ideas or bug reports, tell me which project you tried and what you noticed. Feedback here is public.
 
-**[Leave public feedback on GitHub ↗](https://github.com/egemenulutas123-wq/egemenulutas123-wq/issues/new)**　 ·　 [Portfolio](https://egemen-portfoy.vercel.app/en/)
+[**Leave feedback ↗**](https://github.com/egemenulutas123-wq/egemenulutas123-wq/issues/new)　 ·　 [Portfolio](https://egemen-portfoy.vercel.app/en/)　 ·　 [All projects](https://github.com/egemenulutas123-wq?tab=repositories)

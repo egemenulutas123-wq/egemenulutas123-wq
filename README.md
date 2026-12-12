@@ -1,15 +1,23 @@
-[![Egemen Ulutaş — Software Developer](images/profile.svg)](https://egemen-portfoy.vercel.app/)
+[![Egemen Ulutaş · Web, Mobile, Simulation, Graphics](images/profile.svg)](https://egemen-portfoy.vercel.app/)
 
-<p align="center"><a href="https://egemen-portfoy.vercel.app/"><b>Canlı demolar ↗</b></a>　 ·　 <a href="https://github.com/egemenulutas123-wq?tab=repositories">Depolar</a>　 ·　 <a href="https://github.com/egemenulutas123-wq/egemenulutas123-wq/issues/new">İletişim</a>　 ·　 <a href="https://github.com/egemenulutas123-wq/egemenulutas123-wq/blob/main/README.en.md">English</a></p>
+<p align="center"><a href="https://egemen-portfoy.vercel.app/"><b>Canlı demolar ↗</b></a>　 ·　 <a href="https://github.com/egemenulutas123-wq?tab=repositories">Tüm depolar</a>　 ·　 <a href="https://github.com/egemenulutas123-wq/egemenulutas123-wq/issues/new">İletişim</a>　 ·　 <a href="https://github.com/egemenulutas123-wq/egemenulutas123-wq/blob/main/README.en.md">English</a></p>
 
-## Merhaba, ben Egemen
+Ben Egemen. **Web ve mobil uygulamalar** geliştiriyorum. Aydın Adnan Menderes Üniversitesi’nde Görsel İletişim Tasarımı okuyorum. Haritalar, simülasyonlar ve çizim araçları tasarlarken kodla görsel anlatımı bir araya getiriyorum.
 
-Web ve mobil uygulamalar geliştiriyorum. Aydın Adnan Menderes Üniversitesi’nde Görsel İletişim Tasarımı okuyorum. Tasarım eğitimimi en çok canlı veriyi ekranda gösterirken kullanıyorum. Örneğin SwarmGCS’de 12 aracın konumunu aynı haritada takip edebiliyorsun.
+## Mobil ürünler ve API geliştirme
 
-> **Şu sıralar**  
-> TerraForge 3D’de arazi ve şehir üretimi üzerine çalışıyorum. Bir yandan da Unity’de radyo frekanslarını bulmacaya dönüştüren bir hikâye oyunu geliştiriyorum.
+**Bil Düello**　 `Google Play’de yayımlandı`　 `React Native` `Firebase`  
+Gerçek zamanlı bilgi yarışmasını Google Play’de yayımladım. Oyuncular hesap açmadan rumuzla katılabiliyor. Puan ve kupa verilerini Firestore’da tutuyorum.
 
-## Seçili projeler
+**[Soru Bankam API](https://github.com/egemenulutas123-wq/sorubankam-backend)**　 `TypeScript` `Express` `PostgreSQL`  
+Supabase ile hazırladığım ilk prototipten sonra mobil uygulamanın sunucu tarafını yeniden yazdım. Soru setleri, deneme sonuçları ve rozetler için ayrı API rotaları oluşturdum.
+
+## Proje vitrini
+
+[![TerraForge 3D — Gündüz, gün batımı, gece ve arazi görünümleri](images/showcase.gif)](https://github.com/egemenulutas123-wq/TerraForge-3D)
+
+**[TerraForge 3D](https://github.com/egemenulutas123-wq/TerraForge-3D)**　 `React` `TypeScript` `Three.js`  
+Bir araziyi yeniden oluşturmak için her tepeyi ve binayı ayrı ayrı saklamak gerekir mi? TerraForge’da aynı ayarlar ve aynı başlangıç değeriyle aynı dünyayı üretiyorum. Yukarıdaki dört görünüm uygulamanın kendi ekran görüntülerinden oluşuyor.
 
 <table>
 <tr>
@@ -30,11 +38,11 @@ Web ve mobil uygulamalar geliştiriyorum. Aydın Adnan Menderes Üniversitesi’
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/egemenulutas123-wq/TerraForge-3D"><img width="100%" alt="TerraForge 3D" src="https://raw.githubusercontent.com/egemenulutas123-wq/TerraForge-3D/main/docs/screenshots/sunset.png"/></a>
-<p><sub><b>03　3B GRAFİK</b></sub></p>
-<h3><a href="https://github.com/egemenulutas123-wq/TerraForge-3D">TerraForge 3D</a></h3>
-<p>Aynı dünyayı yeniden oluşturmak için arazi ve şehir üretimini tek bir başlangıç değerine bağladım.</p>
-<sub>TypeScript · Three.js</sub>
+<a href="https://github.com/egemenulutas123-wq/elemental-sandbox"><img src="images/elemental.jpg" width="100%" alt="Elemental Sandbox"/></a>
+<p><sub><b>03　FİZİK</b></sub></p>
+<h3><a href="https://github.com/egemenulutas123-wq/elemental-sandbox">Elemental Sandbox</a></h3>
+<p>14 elementli simülasyonda lavın yoluna su çiz. Termal görünüme geçerek ısının hangi malzemede daha hızlı yayıldığını incele.</p>
+<sub>Canvas 2D · TypeScript</sub> · <a href="https://elemental-sandbox-three.vercel.app">Demo ↗</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/egemenulutas123-wq/lumasprite-studio"><img width="100%" alt="LumaSprite Studio" src="images/lumasprite.jpg"/></a>
@@ -46,30 +54,21 @@ Web ve mobil uygulamalar geliştiriyorum. Aydın Adnan Menderes Üniversitesi’
 </tr>
 </table>
 
-## Mobil uygulama ve API geliştirme
+**Algoritma çalışmaları**　 [City Generator](https://github.com/egemenulutas123-wq/procedural-city-generator) · [Dungeon Engine](https://github.com/egemenulutas123-wq/procedural-dungeon-engine)
 
-**Bil Düello**　 `React Native` `Firebase`  
-Gerçek zamanlı bilgi yarışmasını Google Play’de yayımladım. Oyuncular hesap açmadan rumuzla katılabiliyor. Puan ve kupa verilerini Firestore’da tutuyorum.
+## Şu sıralar ne öğreniyorum?
 
-**[Soru Bankam API](https://github.com/egemenulutas123-wq/sorubankam-backend)**　 `TypeScript` `Express` `PostgreSQL`  
-Supabase ile hazırladığım ilk prototipten sonra mobil uygulamanın sunucu tarafını yeniden yazdım. Soru setleri, deneme sonuçları ve rozetler için ayrı API rotaları oluşturdum.
+- **Unity · C#** — Hikâye odaklı bir oyunda radyo frekanslarını bulmacaya dönüştürüyorum.
+- **Arduino · ESP32** — Akıllı acil durum kabini projem için sensörlerden veri toplamayı araştırıyorum.
+- **Python · OpenCV** — Otonom sistemlerde görüntü işlemeye odaklanıyorum.
 
-## Tarayıcıda dene
+## Yolculuğum
 
-<table><tr>
-<td width="48%"><a href="https://elemental-sandbox-three.vercel.app"><img src="images/elemental.jpg" width="100%" alt="Elemental Sandbox"/></a></td>
-<td><h3>Elemental Sandbox</h3>
-Yanardağ sahnesini aç, lavın yoluna su çiz ve termal görünümde ısının nasıl yayıldığını izle. Simülasyonda 14 element var.
-<p><a href="https://elemental-sandbox-three.vercel.app"><b>Simülasyonu aç ↗</b></a> · <a href="https://github.com/egemenulutas123-wq/elemental-sandbox">Kaynak kod</a></p></td>
-</tr></table>
-
-## Eğitim ve ekip deneyimi
-
-| Program veya ekip | Deneyimim |
+| Dönem | Çalışma |
 | --- | --- |
-| Aydın Adnan Menderes Üniversitesi | Görsel İletişim Tasarımı lisans öğrencisiyim. |
-| Siber Vatan 2026 | Fırat Kalkınma Ajansı üzerinden programa kabul edildim. |
-| Tulgar | Aralık 2026’da takıma katıldım. Otonom sistemler ve simülasyonla ilgileniyorum. |
+| Aralık 2026 | Tulgar takımına katıldım. |
+| Ağustos 2026 | Bil Düello’yu Google Play’de yayımladım. |
+| Aralık 2025 | Fırat Kalkınma Ajansı üzerinden Siber Vatan 2026 programına kabul edildim. |
 
 ## Kullandığım teknolojiler
 
@@ -81,14 +80,15 @@ Yanardağ sahnesini aç, lavın yoluna su çiz ve termal görünümde ısının 
 | **Grafik ve oyun** | <img height="30" src="https://skillicons.dev/icons?i=threejs,unity,godot" alt="Three.js, Unity, Godot"/> <br/> <sub>Three.js, Unity, Godot</sub> |
 | **Geliştirme** | <img height="30" src="https://skillicons.dev/icons?i=git,docker,vscode" alt="Git, Docker, VS Code"/> <br/> <sub>Git, Docker, VS Code</sub> |
 
-## GitHub çalışmalarım
+## GitHub etkinliğim
 
-[![TypeScript 5, HTML 5, Python 4, atanmamış 1](images/languages-tr.svg)](https://github.com/egemenulutas123-wq?tab=repositories)
+[![Açık depoların birincil programlama dilleri](images/activity.svg)](https://github.com/egemenulutas123-wq?tab=repositories)
+[![GitHub katkı takvimi](images/calendar.svg)](https://github.com/egemenulutas123-wq#year-list-container)
 
-[Katkı grafiği](https://github.com/egemenulutas123-wq#year-list-container) · [Şehir üretimi](https://github.com/egemenulutas123-wq/procedural-city-generator) · [Zindan üretimi](https://github.com/egemenulutas123-wq/procedural-dungeon-engine)
+<sub>Üstte her açık depo tek bir ana dille sayılır. Altta GitHub profilindeki son bir yıllık katkı yoğunluğu gösterilir. Grafikler pazartesi günleri güncellenir.</sub>
 
 ## İletişim
 
-Bir projeyi denedin mi? Hangi özelliği kullandığını ve neyi iyileştirebileceğimi duymak isterim.
+Bir fikrin veya hata bildirimin varsa hangi projeyi denediğini ve ne gözlemlediğini yazabilirsin. Buraya yazdığın geri bildirimler herkese açıktır.
 
-**[GitHub’da herkese açık geri bildirim bırak ↗](https://github.com/egemenulutas123-wq/egemenulutas123-wq/issues/new)**　 ·　 [Portföy](https://egemen-portfoy.vercel.app/)
+[**Geri bildirim bırak ↗**](https://github.com/egemenulutas123-wq/egemenulutas123-wq/issues/new)　 ·　 [Portföy](https://egemen-portfoy.vercel.app/)　 ·　 [Tüm projeler](https://github.com/egemenulutas123-wq?tab=repositories)
