@@ -24,7 +24,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add images/calendar.svg images/activity.svg images/showcase.gif
+          git add images/city-*.svg images/stats-*.svg images/calendar.svg images/activity.svg images/showcase.gif
           if ! git diff --cached --quiet; then
             git commit -m "Refresh public project metrics and gallery"
             git push

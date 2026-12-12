@@ -10,7 +10,7 @@ def get(url):
     with urlopen(Request(url, headers={'User-Agent':'public-profile'}),timeout=25) as r:
         return r.read()
 
-repos = json.loads(subprocess.check_output(['gh','api',f'users/{user}/repos?type=owner&per_page=100']))
+repos = [r for page in json.loads(subprocess.check_output(['gh','api','--paginate','--slurp',f'users/{user}/repos?type=owner&per_page=100'])) for r in page]
 assert repos and all(not r['private'] for r in repos)
 langs = Counter(r['language'] or '—' for r in repos)
 svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" font-family="DejaVu Sans,sans-serif" viewBox="0 0 1000 180"><rect width="1000" height="180" rx="18" fill="#0c1828"/>']
@@ -36,8 +36,9 @@ if not gallery.exists():
         subprocess.run(['convert','-limit','memory','256MiB','-delay','210',*paths,'-resize','680x','-colors','128','-loop','0',str(gallery)],check=True)
 
 # Use only the public contribution grid. No private repository names or tokens.
-query='query {user(login:"egemenulutas123-wq"){contributionsCollection{contributionCalendar{weeks{contributionDays{date contributionLevel}}}}}}'
-weeks=json.loads(subprocess.check_output(['gh','api','graphql','-f','query='+query]))['data']['user']['contributionsCollection']['contributionCalendar']['weeks']
+query='query {user(login:"egemenulutas123-wq"){contributionsCollection{totalCommitContributions totalPullRequestContributions contributionCalendar{weeks{contributionDays{date contributionCount contributionLevel}}}}}}'
+stats=json.loads(subprocess.check_output(['gh','api','graphql','-f','query='+query]))['data']['user']['contributionsCollection']
+weeks=stats['contributionCalendar']['weeks']
 levels=['NONE','FIRST_QUARTILE','SECOND_QUARTILE','THIRD_QUARTILE','FOURTH_QUARTILE']
 days={day['date']:levels.index(day['contributionLevel']) for week in weeks for day in week['contributionDays']}
 if len(days)>=350:
@@ -52,3 +53,43 @@ if len(days)>=350:
     Path('images/calendar.svg').write_text(''.join(grid))
 else:
     raise ValueError('Public contribution grid unavailable')
+
+from math import sqrt
+from xml.etree import ElementTree
+counts={d['date']:d['contributionCount'] for w in weeks for d in w['contributionDays']}
+peak=max(1,max(counts.values()))
+streak=best=0
+for day in sorted(counts):
+    streak=streak+1 if counts[day] else 0
+    best=max(best,streak)
+def label(x,y,value,size,color):
+    return f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}">{escape(str(value))}</text>'
+for theme in ('dark','light'):
+    dark=theme=='dark'
+    bg,ink,muted,base=('#0c1828','#edf6ff','#a5bad3','#243957') if dark else ('#edf4fa','#122841','#435b76','#cbdced')
+    def start(height):
+        return f'<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="{height}" viewBox="0 0 1100 {height}" font-family="DejaVu Sans,sans-serif"><rect width="1100" height="{height}" fill="{bg}" rx="22"/>'
+    city=[start(372),label(36,44,'EGEMEN ULUTAŞ   /   CONTRIBUTION CITY',21,ink),label(735,44,dates[0]+'  —  '+dates[-1],20,muted)]
+    for i,day in enumerate(dates,offset):
+        week,row=divmod(i,7)
+        x=131+week*17-row*15
+        y=178+week*2+row*12
+        n=counts[day]
+        h=round(118*sqrt(n/peak)) if n else 0
+        city.append(f'<g transform="translate({x},{y})"><title>{day} · {n}</title>')
+        top=base
+        if n:
+            top,left,right=('#86f7df','#209a99','#146277') if n<peak*.5 else ('#d8c6ff','#9567e1','#5639a5')
+            city.append(f'<path fill="{left}" d="M-13 0l13 5v-{h}l-13 -5Z"/><path fill="{right}" d="M0 5l14 -9v-{h}l-14 9Z"/>')
+        city.append(f'<path fill="{top}" d="M-13 {-h}l14 -9 13 5 -14 9Z"/></g>')
+    city.append('</svg>')
+    Path(f'images/city-{theme}.svg').write_text(''.join(city))
+    for lang in ('tr','en'):
+        titles=['Açık depo','Yıldız','Commit','Pull request','En uzun seri'] if lang=='tr' else ['Public repos','Stars','Commits','Pull requests','Best streak']
+        values=[len(repos),sum(r['stargazers_count'] for r in repos),stats['totalCommitContributions'],stats['totalPullRequestContributions'],str(best)+(' gün' if lang=='tr' else ' days')]
+        panel=start(135)
+        for i,(title,value) in enumerate(zip(titles,values)):
+            panel+=label(34+i*216,50,title,21,muted)+label(34+i*216,104,value,39,ink)
+        Path(f'images/stats-{lang}-{theme}.svg').write_text(panel+'</svg>')
+for path in Path('images').glob('*.svg'):
+    ElementTree.parse(path)
