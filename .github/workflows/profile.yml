@@ -16,8 +16,10 @@ jobs:
       - uses: actions/checkout@v4
       - name: Prepare image tools
         if: hashFiles('images/showcase.gif') == ''
-        run: sudo apt-get update -qq && sudo apt-get install -y imagemagick
+        run: command -v convert || (sudo apt-get update -qq && sudo apt-get install -y imagemagick)
       - run: python3 scripts/profile.py
+        env:
+          GH_TOKEN: ${{ github.token }}
       - name: Update generated assets
         run: |
           git config user.name "github-actions[bot]"

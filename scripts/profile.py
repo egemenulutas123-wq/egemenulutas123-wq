@@ -1,4 +1,4 @@
-"""Render aggregate public repository data. No account credentials required."""
+"""Render aggregate public repository data. Uses the built-in workflow token for GitHub API rate limits."""
 from collections import Counter
 from datetime import date
 from urllib.request import Request, urlopen
@@ -10,7 +10,7 @@ def get(url):
     with urlopen(Request(url, headers={'User-Agent':'public-profile'}),timeout=25) as r:
         return r.read()
 
-repos = json.loads(get(f'https://api.github.com/users/{user}/repos?type=owner&per_page=100'))
+repos = json.loads(subprocess.check_output(['gh','api',f'users/{user}/repos?type=owner&per_page=100']))
 assert repos and all(not r['private'] for r in repos)
 langs = Counter(r['language'] or '—' for r in repos)
 svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" font-family="DejaVu Sans,sans-serif" viewBox="0 0 1000 180"><rect width="1000" height="180" rx="18" fill="#0c1828"/>']
@@ -36,14 +36,10 @@ if not gallery.exists():
         subprocess.run(['convert','-limit','memory','256MiB','-delay','210',*paths,'-resize','680x','-colors','128','-loop','0',str(gallery)],check=True)
 
 # Use only the public contribution grid. No private repository names or tokens.
-from html.parser import HTMLParser
-class Calendar(HTMLParser):
-    def handle_starttag(self, tag, attrs):
-        a=dict(attrs)
-        if a.get('data-date') and a.get('data-level') in ('0','1','2','3','4'):
-            days[a['data-date']]=int(a['data-level'])
-days={}
-Calendar().feed(get(f'https://github.com/users/{user}/contributions').decode())
+query='query {user(login:"egemenulutas123-wq"){contributionsCollection{contributionCalendar{weeks{contributionDays{date contributionLevel}}}}}}'
+weeks=json.loads(subprocess.check_output(['gh','api','graphql','-f','query='+query]))['data']['user']['contributionsCollection']['contributionCalendar']['weeks']
+levels=['NONE','FIRST_QUARTILE','SECOND_QUARTILE','THIRD_QUARTILE','FOURTH_QUARTILE']
+days={day['date']:levels.index(day['contributionLevel']) for week in weeks for day in week['contributionDays']}
 if len(days)>=350:
     dates=sorted(days)[-365:]
     offset=(date.fromisoformat(dates[0]).weekday()+1)%7
