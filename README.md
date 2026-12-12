@@ -72,24 +72,6 @@ Bir araziyi yeniden oluşturmak için her tepeyi ve binayı ayrı ayrı saklamak
 | **Grafik ve oyun** | <img height="30" src="https://skillicons.dev/icons?i=threejs,unity,godot" alt="Three.js, Unity, Godot"/> <br/> <sub>Three.js, Unity, Godot</sub> |
 | **Geliştirme** | <img height="30" src="https://skillicons.dev/icons?i=git,docker,vscode" alt="Git, Docker, VS Code"/> <br/> <sub>Git, Docker, VS Code</sub> |
 
-## GitHub etkinliğim
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stats-tr-dark.svg"/><img width="100%" src="images/stats-tr-light.svg" alt="Açık depolar, yıldızlar, commit, pull request ve en uzun katkı serisi"/></picture>
-
-<a href="https://github.com/egemenulutas123-wq#year-list-container"><picture><source media="(prefers-color-scheme: dark)" srcset="images/city-dark.svg"/><img width="100%" src="images/city-light.svg" alt="Son 365 günlük katkı şehri"/></picture></a>
-
-Her bina bir günü temsil eder. Katkı sayısı arttıkça bina yükselir. Açık depo ve yıldız sayıları güncel toplamları, diğer kartlar son bir yıllık GitHub etkinliğini gösterir.
-
-<details>
-<summary>Dil dağılımı ve katkı takvimi</summary>
-
-![Depo başına bir ana dil](images/activity.svg)
-![Katkı takvimi](images/calendar.svg)
-
-</details>
-
-<sub>Her pazartesi güncellenir.</sub>
-
 ## İletişim
 
 Bir fikrin veya hata bildirimin varsa hangi projeyi denediğini ve ne gözlemlediğini yazabilirsin. Buraya yazdığın geri bildirimler herkese açıktır.

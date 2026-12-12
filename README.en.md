@@ -72,24 +72,6 @@ How much of a landscape do you need to save to recreate it? TerraForge regenerat
 | **Graphics and games** | <img height="30" src="https://skillicons.dev/icons?i=threejs,unity,godot" alt="Three.js, Unity, Godot"/> <br/> <sub>Three.js, Unity, Godot</sub> |
 | **Development** | <img height="30" src="https://skillicons.dev/icons?i=git,docker,vscode" alt="Git, Docker, VS Code"/> <br/> <sub>Git, Docker, VS Code</sub> |
 
-## GitHub activity
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stats-en-dark.svg"/><img width="100%" src="images/stats-en-light.svg" alt="Public repositories, stars, commits, pull requests and best streak"/></picture>
-
-<a href="https://github.com/egemenulutas123-wq#year-list-container"><picture><source media="(prefers-color-scheme: dark)" srcset="images/city-dark.svg"/><img width="100%" src="images/city-light.svg" alt="365-day contribution city"/></picture></a>
-
-Each building represents one day. More contributions make a taller building. Public repositories and stars are totals at refresh time. The other cards cover the past year of GitHub activity.
-
-<details>
-<summary>Language breakdown and contribution calendar</summary>
-
-![One primary language per repository](images/activity.svg)
-![Contribution calendar](images/calendar.svg)
-
-</details>
-
-<sub>Updated on Mondays.</sub>
-
 ## Contact
 
 For ideas or bug reports, tell me which project you tried and what you noticed. Feedback here is public.
