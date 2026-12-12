@@ -1,10 +1,13 @@
 [![Egemen Ulutaş — Software Developer](images/profile.svg)](https://egemen-portfoy.vercel.app/en/)
 
-<p align="center"><a href="https://egemen-portfoy.vercel.app/en/"><b>View portfolio ↗</b></a>　 ·　 <a href="https://github.com/egemenulutas123-wq?tab=repositories">Repositories</a>　 ·　 <a href="https://github.com/egemenulutas123-wq">Türkçe</a></p>
+<p align="center"><a href="https://egemen-portfoy.vercel.app/en/"><b>Live demos ↗</b></a>　 ·　 <a href="https://github.com/egemenulutas123-wq?tab=repositories">Repositories</a>　 ·　 <a href="https://github.com/egemenulutas123-wq/egemenulutas123-wq/issues/new">Contact</a>　 ·　 <a href="https://github.com/egemenulutas123-wq">Türkçe</a></p>
 
-I’m Egemen, a software developer studying Visual Communication Design at Aydın Adnan Menderes University. When I design a web or mobile interface, I start with one question. **What should someone notice first?**
+## Hi, I’m Egemen
 
-In a clinic dashboard it might be the next appointment. In a simulation it might be a vehicle changing direction. Those details shape both the interface and the code behind it.
+I build web and mobile apps and study Visual Communication Design at Aydın Adnan Menderes University. I draw on my design training most when working with live data. In SwarmGCS, for example, you can track 12 vehicles on a single map.
+
+> **Currently building**  
+> I’m working on terrain and city generation in TerraForge 3D. I’m also building a narrative game in Unity where tuning a radio is part of solving puzzles.
 
 ## Selected work
 
@@ -60,24 +63,32 @@ Open the volcano scene, draw water in the lava’s path and switch to the therma
 <p><a href="https://elemental-sandbox-three.vercel.app"><b>Launch demo ↗</b></a> · <a href="https://github.com/egemenulutas123-wq/elemental-sandbox">Source</a></p></td>
 </tr></table>
 
-## Toolkit
+## Education and teams
 
-![TypeScript, Python, C#, React, Node.js, FastAPI, PostgreSQL, Firebase, Three.js, Unity, Git, Docker](https://skillicons.dev/icons?i=ts,py,cs,react,nodejs,fastapi,postgres,firebase,threejs,unity,git,docker&perline=12)
+| Program or team | My involvement |
+| --- | --- |
+| Aydın Adnan Menderes University | Undergraduate student in Visual Communication Design. |
+| Siber Vatan 2026 | Accepted into the program through Fırat Development Agency. |
+| Tulgar | Joined the team in December 2026. My interests include autonomous systems and simulation. |
 
-**Algorithm studies**　 [City generation](https://github.com/egemenulutas123-wq/procedural-city-generator) · [Dungeon generation](https://github.com/egemenulutas123-wq/procedural-dungeon-engine)
+## Tools I use
 
-<details>
-<summary>Primary languages across 15 public repositories · 12 December 2026</summary>
+| Area | Tools |
+| --- | --- |
+| **Languages** | <img height="30" src="https://skillicons.dev/icons?i=ts,js,py,cs" alt="TypeScript, JavaScript, Python, C#"/> <br/> <sub>TypeScript, JavaScript, Python, C#</sub> |
+| **Web & API** | <img height="30" src="https://skillicons.dev/icons?i=react,nodejs,express,flask,fastapi" alt="React, Node.js, Express, Flask, FastAPI"/> <br/> <sub>React, Node.js, Express, Flask, FastAPI</sub> |
+| **Mobile and data** | <img height="30" src="https://skillicons.dev/icons?i=react,firebase,postgres" alt="React Native, Firebase, PostgreSQL"/> <br/> <sub>React Native, Firebase, PostgreSQL</sub> |
+| **Graphics and games** | <img height="30" src="https://skillicons.dev/icons?i=threejs,unity,godot" alt="Three.js, Unity, Godot"/> <br/> <sub>Three.js, Unity, Godot</sub> |
+| **Development** | <img height="30" src="https://skillicons.dev/icons?i=git,docker,vscode" alt="Git, Docker, VS Code"/> <br/> <sub>Git, Docker, VS Code</sub> |
 
-| Primary language | Repositories |
-| --- | ---: |
-| TypeScript | 5 |
-| HTML | 5 |
-| Python | 4 |
-| Unclassified | 1 |
+## GitHub activity
 
-</details>
+[![TypeScript 5, HTML 5, Python 4, unclassified 1](images/languages-en.svg)](https://github.com/egemenulutas123-wq?tab=repositories)
 
----
+[Contribution graph](https://github.com/egemenulutas123-wq#year-list-container) · [City generator](https://github.com/egemenulutas123-wq/procedural-city-generator) · [Dungeon engine](https://github.com/egemenulutas123-wq/procedural-dungeon-engine)
 
-<p align="center"><a href="https://egemen-portfoy.vercel.app/en/">Explore live demos ↗</a>　 ·　 <a href="https://github.com/egemenulutas123-wq#year-list-container">Contribution history</a></p>
+## Contact
+
+Tried one of my projects? I’d love to hear which feature you used and what I could improve.
+
+**[Leave public feedback on GitHub ↗](https://github.com/egemenulutas123-wq/egemenulutas123-wq/issues/new)**　 ·　 [Portfolio](https://egemen-portfoy.vercel.app/en/)

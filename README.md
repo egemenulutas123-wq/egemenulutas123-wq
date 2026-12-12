@@ -1,10 +1,13 @@
 [![Egemen Ulutaş — Software Developer](images/profile.svg)](https://egemen-portfoy.vercel.app/)
 
-<p align="center"><a href="https://egemen-portfoy.vercel.app/"><b>Portföyü aç ↗</b></a>　 ·　 <a href="https://github.com/egemenulutas123-wq?tab=repositories">Tüm depolar</a>　 ·　 <a href="https://github.com/egemenulutas123-wq/egemenulutas123-wq/blob/main/README.en.md">English</a></p>
+<p align="center"><a href="https://egemen-portfoy.vercel.app/"><b>Canlı demolar ↗</b></a>　 ·　 <a href="https://github.com/egemenulutas123-wq?tab=repositories">Depolar</a>　 ·　 <a href="https://github.com/egemenulutas123-wq/egemenulutas123-wq/issues/new">İletişim</a>　 ·　 <a href="https://github.com/egemenulutas123-wq/egemenulutas123-wq/blob/main/README.en.md">English</a></p>
 
-Ben Egemen. Web ve mobil uygulamalar geliştiriyor, Aydın Adnan Menderes Üniversitesi’nde Görsel İletişim Tasarımı okuyorum. 
+## Merhaba, ben Egemen
 
-**Kullanıcı ekrana ilk baktığında neyi fark etmeli?** Bir klinik panelinde sıradaki randevuyu, bir simülasyonda haritada yön değiştiren aracı. Arayüzlerimi tasarlarken önce buna karar veriyorum.
+Web ve mobil uygulamalar geliştiriyorum. Aydın Adnan Menderes Üniversitesi’nde Görsel İletişim Tasarımı okuyorum. Tasarım eğitimimi en çok canlı veriyi ekranda gösterirken kullanıyorum. Örneğin SwarmGCS’de 12 aracın konumunu aynı haritada takip edebiliyorsun.
+
+> **Şu sıralar**  
+> TerraForge 3D’de arazi ve şehir üretimi üzerine çalışıyorum. Bir yandan da Unity’de radyo frekanslarını bulmacaya dönüştüren bir hikâye oyunu geliştiriyorum.
 
 ## Seçili projeler
 
@@ -60,24 +63,32 @@ Yanardağ sahnesini aç, lavın yoluna su çiz ve termal görünümde ısının 
 <p><a href="https://elemental-sandbox-three.vercel.app"><b>Simülasyonu aç ↗</b></a> · <a href="https://github.com/egemenulutas123-wq/elemental-sandbox">Kaynak kod</a></p></td>
 </tr></table>
 
-## Teknolojiler
+## Eğitim ve ekip deneyimi
 
-![TypeScript, Python, C#, React, Node.js, FastAPI, PostgreSQL, Firebase, Three.js, Unity, Git, Docker](https://skillicons.dev/icons?i=ts,py,cs,react,nodejs,fastapi,postgres,firebase,threejs,unity,git,docker&perline=12)
+| Program veya ekip | Deneyimim |
+| --- | --- |
+| Aydın Adnan Menderes Üniversitesi | Görsel İletişim Tasarımı lisans öğrencisiyim. |
+| Siber Vatan 2026 | Fırat Kalkınma Ajansı üzerinden programa kabul edildim. |
+| Tulgar | Aralık 2026’da takıma katıldım. Otonom sistemler ve simülasyonla ilgileniyorum. |
 
-**Algoritma çalışmaları**　 [Şehir üretimi](https://github.com/egemenulutas123-wq/procedural-city-generator) · [Zindan üretimi](https://github.com/egemenulutas123-wq/procedural-dungeon-engine)
+## Kullandığım teknolojiler
 
-<details>
-<summary>15 açık deponun dil dağılımı · 12 Aralık 2026</summary>
+| Alan | Araçlar |
+| --- | --- |
+| **Diller** | <img height="30" src="https://skillicons.dev/icons?i=ts,js,py,cs" alt="TypeScript, JavaScript, Python, C#"/> <br/> <sub>TypeScript, JavaScript, Python, C#</sub> |
+| **Web & API** | <img height="30" src="https://skillicons.dev/icons?i=react,nodejs,express,flask,fastapi" alt="React, Node.js, Express, Flask, FastAPI"/> <br/> <sub>React, Node.js, Express, Flask, FastAPI</sub> |
+| **Mobil ve veri** | <img height="30" src="https://skillicons.dev/icons?i=react,firebase,postgres" alt="React Native, Firebase, PostgreSQL"/> <br/> <sub>React Native, Firebase, PostgreSQL</sub> |
+| **Grafik ve oyun** | <img height="30" src="https://skillicons.dev/icons?i=threejs,unity,godot" alt="Three.js, Unity, Godot"/> <br/> <sub>Three.js, Unity, Godot</sub> |
+| **Geliştirme** | <img height="30" src="https://skillicons.dev/icons?i=git,docker,vscode" alt="Git, Docker, VS Code"/> <br/> <sub>Git, Docker, VS Code</sub> |
 
-| GitHub ana dili | Depo sayısı |
-| --- | ---: |
-| TypeScript | 5 |
-| HTML | 5 |
-| Python | 4 |
-| Atanmamış | 1 |
+## GitHub çalışmalarım
 
-</details>
+[![TypeScript 5, HTML 5, Python 4, atanmamış 1](images/languages-tr.svg)](https://github.com/egemenulutas123-wq?tab=repositories)
 
----
+[Katkı grafiği](https://github.com/egemenulutas123-wq#year-list-container) · [Şehir üretimi](https://github.com/egemenulutas123-wq/procedural-city-generator) · [Zindan üretimi](https://github.com/egemenulutas123-wq/procedural-dungeon-engine)
 
-<p align="center"><a href="https://egemen-portfoy.vercel.app/">Canlı demoları keşfet ↗</a>　 ·　 <a href="https://github.com/egemenulutas123-wq#year-list-container">Katkı geçmişi</a></p>
+## İletişim
+
+Bir projeyi denedin mi? Hangi özelliği kullandığını ve neyi iyileştirebileceğimi duymak isterim.
+
+**[GitHub’da herkese açık geri bildirim bırak ↗](https://github.com/egemenulutas123-wq/egemenulutas123-wq/issues/new)**　 ·　 [Portföy](https://egemen-portfoy.vercel.app/)
