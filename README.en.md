@@ -56,20 +56,6 @@ How much of a landscape do you need to save to recreate it? TerraForge regenerat
 
 **Algorithm studies**　 [City Generator](https://github.com/egemenulutas123-wq/procedural-city-generator) · [Dungeon Engine](https://github.com/egemenulutas123-wq/procedural-dungeon-engine)
 
-## What I’m exploring
-
-- **Unity · C#** — I’m turning radio tuning into a puzzle mechanic for a narrative game.
-- **Arduino · ESP32** — I’m exploring sensor data collection for a smart emergency cabinet.
-- **Python · OpenCV** — I’m studying computer vision for autonomous systems.
-
-## Milestones
-
-| Date | Milestone |
-| --- | --- |
-| Dec 2026 | Joined the Tulgar team. |
-| Aug 2026 | Released Bil Düello on Google Play. |
-| Dec 2025 | Accepted into Siber Vatan 2026 through Fırat Development Agency. |
-
 ## Tools I use
 
 | Area | Tools |

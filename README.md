@@ -56,20 +56,6 @@ Bir araziyi yeniden oluşturmak için her tepeyi ve binayı ayrı ayrı saklamak
 
 **Algoritma çalışmaları**　 [City Generator](https://github.com/egemenulutas123-wq/procedural-city-generator) · [Dungeon Engine](https://github.com/egemenulutas123-wq/procedural-dungeon-engine)
 
-## Şu sıralar ne öğreniyorum?
-
-- **Unity · C#** — Hikâye odaklı bir oyunda radyo frekanslarını bulmacaya dönüştürüyorum.
-- **Arduino · ESP32** — Akıllı acil durum kabini projem için sensörlerden veri toplamayı araştırıyorum.
-- **Python · OpenCV** — Otonom sistemlerde görüntü işlemeye odaklanıyorum.
-
-## Yolculuğum
-
-| Dönem | Çalışma |
-| --- | --- |
-| Aralık 2026 | Tulgar takımına katıldım. |
-| Ağustos 2026 | Bil Düello’yu Google Play’de yayımladım. |
-| Aralık 2025 | Fırat Kalkınma Ajansı üzerinden Siber Vatan 2026 programına kabul edildim. |
-
 ## Kullandığım teknolojiler
 
 | Alan | Araçlar |
