@@ -14,12 +14,15 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+      - name: Prepare image tools
+        if: hashFiles('images/showcase.gif') == ''
+        run: sudo apt-get update -qq && sudo apt-get install -y imagemagick
       - run: python3 scripts/profile.py
       - name: Update generated assets
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add images/activity.svg images/showcase.gif
+          git add images/calendar.svg images/activity.svg images/showcase.gif
           if ! git diff --cached --quiet; then
             git commit -m "Refresh public project metrics and gallery"
             git push

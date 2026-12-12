@@ -34,3 +34,25 @@ if not gallery.exists():
             p.write_bytes(get(f'https://raw.githubusercontent.com/{user}/TerraForge-3D/main/docs/screenshots/{name}.png'))
             paths.append(str(p))
         subprocess.run(['convert','-limit','memory','256MiB','-delay','210',*paths,'-resize','680x','-colors','128','-loop','0',str(gallery)],check=True)
+
+# Use only the public contribution grid. No private repository names or tokens.
+from html.parser import HTMLParser
+class Calendar(HTMLParser):
+    def handle_starttag(self, tag, attrs):
+        a=dict(attrs)
+        if a.get('data-date') and a.get('data-level') in ('0','1','2','3','4'):
+            days[a['data-date']]=int(a['data-level'])
+days={}
+Calendar().feed(get(f'https://github.com/users/{user}/contributions').decode())
+if len(days)>=350:
+    dates=sorted(days)[-365:]
+    offset=(date.fromisoformat(dates[0]).weekday()+1)%7
+    grid=['<svg xmlns="http://www.w3.org/2000/svg" width="1076" height="156" viewBox="0 0 1076 156"><rect width="1076" height="156" rx="14" fill="#0c1828"/>']
+    for i,day in enumerate(dates,offset):
+        color=['#213049','#27546b','#287f89','#37bfae','#64f4cc'][days[day]]
+        grid.append(f'<rect x="{10+i//7*20}" y="{10+i%7*20}" width="16" height="16" rx="4" fill="{color}"/>')
+    path='M18 18 '+ ' '.join(('H1058' if row%2==0 else 'H18')+(' v20' if row<6 else '') for row in range(7))
+    grid.append(f'<style>@media(prefers-reduced-motion:no-preference){{path{{animation:scan 52s linear infinite}}@keyframes scan{{to{{stroke-dashoffset:-8000}}}}}}</style><path d="{path}" fill="none" stroke="#bb9aff" stroke-width="9" stroke-linecap="round" stroke-dasharray="72 7928"/></svg>')
+    Path('images/calendar.svg').write_text(''.join(grid))
+else:
+    raise ValueError('Public contribution grid unavailable')
